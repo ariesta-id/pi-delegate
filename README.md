@@ -2,7 +2,7 @@
 
 A system-agnostic, agent-agnostic [Agent Skill](https://agentskills.io) for delegating context-heavy codebase exploration, log/diff triage, and scoped multi-file edits from any orchestrator coding agent to the local [`pi`](https://github.com/badlogic/pi-mono) coding agent CLI.
 
-> **Note:** This skill was totally vibecoded by **Gemini 4 Neon (Medium)** via **Antigravity**.
+> **Note:** This skill was totally vibecoded with **Gemini 4 Neon (Medium)** via **Antigravity**.
 
 ## Why?
 
